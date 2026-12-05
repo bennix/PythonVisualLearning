@@ -44,3 +44,11 @@ python3 -m http.server 8000 --directory _site
 浏览器访问 `http://localhost:8000`。重新构建某个实验室需要 Node.js，进入对应目录运行 `node source/build.mjs`；重新生成真值数据所需 Python 及科学计算依赖见各实验室说明。原有教学内容和构建来源均保留，不把已有说明中的验证记录当作本次重新执行的结果。
 
 项目中 `source/iso-kit.mjs` 等第三方代码保留其原有许可与署名。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
